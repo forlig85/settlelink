@@ -88,7 +88,7 @@ async function render() {
   el('review-count').textContent = reviews.length ? `${reviews.length} waiting` : '';
 
   renderInvoices(invoices, reviews);
-  renderReceipts(invoices.filter((invoice) => invoice.receipt));
+  renderReceipts(invoices.filter((invoice) => invoice.receipt).map((invoice) => invoice.receipt));
   renderReviews(reviews);
 }
 
@@ -281,6 +281,7 @@ async function bootstrap() {
       const seed = response.ok ? await response.json() : null;
       if (seed) {
         for (const invoice of seed.invoices ?? []) await store.saveInvoice(invoice);
+        for (const orphan of seed.orphans ?? []) await store.addOrphanReview(orphan);
         if (seed.account) el('destination').value = seed.account;
         localStorage.setItem(`${STORAGE_KEY}.seeded`, '1');
       }

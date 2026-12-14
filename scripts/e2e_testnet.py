@@ -200,7 +200,7 @@ def main() -> int:
     log(json.dumps({"summary": report["summary"], "review": len(report["review_queue"])}, indent=2))
 
     store = json.loads(STORE.read_text())
-    seed = {"account": merchant.public_key, "invoices": store["invoices"]}
+    seed = {"account": merchant.public_key, "invoices": store["invoices"], "orphans": store.get("orphans", [])}
     (ROOT / "seed.json").write_text(json.dumps(seed, indent=2) + "\n")
     log("seed.json refreshed for the demo page")
     return 0

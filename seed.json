@@ -276,5 +276,27 @@
       "review": [],
       "receipt": null
     }
+  ],
+  "orphans": [
+    {
+      "reason": "memo_mismatch",
+      "payment_id": "26854575076044801",
+      "transaction_hash": "901a6348a8d67b9a3e36d7376d5768abad94d66a1e2dcb43d54494ebdc904b4d",
+      "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+      "amount": "7.0000000",
+      "memo": "SL-P8MF8R48EX7T",
+      "at": "2026-12-14T22:14:53Z",
+      "note": "no invoice with this memo on this account"
+    },
+    {
+      "reason": "missing_memo",
+      "payment_id": "26854587960934401",
+      "transaction_hash": "6331cd1f1f16594c5aa5c5da090ae4c1ae92401805528b3ea8d02d4c9112658c",
+      "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+      "amount": "4.0000000",
+      "memo": null,
+      "at": "2026-12-14T22:15:08Z",
+      "note": "no invoice with this memo on this account"
+    }
   ]
 }
