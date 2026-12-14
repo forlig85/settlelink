@@ -10,6 +10,8 @@ never silently credited and never silently written off.
 
 Live demo (Stellar Testnet, static, no sign-up): **https://forlig85.github.io/settlelink/**
 
+![SettleLink demo: six invoices on testnet, four receipts and the review queue](docs/screenshots/overview.png)
+
 Built for **Stellar Hacks: Full Orbit** (DoraHacks), December 2026.
 
 ---
