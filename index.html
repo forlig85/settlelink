@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SettleLink — invoices that reconcile themselves</title>
+<meta name="description" content="Stellar invoices that reconcile themselves: on-chain payment matching by memo, asset and exact amount, with one receipt per invoice.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b6b63'/><path d='M9 11h14M9 16h9M9 21h14' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap bar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="name">SettleLink</span>
+    </div>
+    <div class="bar-right">
+      <span class="chip">Stellar Testnet</span>
+      <a class="link" href="https://github.com/forlig85/settlelink" target="_blank" rel="noopener">Source</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Invoices that reconcile themselves.</h1>
+    <p class="lede">
+      SettleLink writes an invoice id into the Stellar payment memo, watches the receiving account,
+      and matches each payment by memo, asset and exact amount. When the invoice is covered it issues
+      one receipt and links the transaction that paid it. Anything that does not match exactly waits
+      in the review queue — nothing is guessed, nothing is silently written off.
+    </p>
+    <div class="hero-actions">
+      <button id="sync" class="primary" type="button">Sync payments</button>
+      <span id="sync-status" class="sync-status" role="status"></span>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Summary">
+    <div class="stat"><span class="stat-label">Invoices</span><span class="stat-value" id="stat-invoices">—</span></div>
+    <div class="stat"><span class="stat-label">Expected</span><span class="stat-value" id="stat-expected">—</span></div>
+    <div class="stat"><span class="stat-label">Received</span><span class="stat-value" id="stat-credited">—</span></div>
+    <div class="stat"><span class="stat-label">Outstanding</span><span class="stat-value" id="stat-outstanding">—</span></div>
+  </section>
+
+  <div class="cols">
+    <div class="col">
+      <section class="card">
+        <h2>New invoice</h2>
+        <form id="invoice-form" autocomplete="off">
+          <div class="field">
+            <label for="merchant">Merchant</label>
+            <input id="merchant" name="merchant" value="Nova Studio" maxlength="64" required>
+          </div>
+          <div class="field">
+            <label for="description">Description</label>
+            <input id="description" name="description" value="December retainer" maxlength="160">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="amount">Amount (XLM)</label>
+              <input id="amount" name="amount" inputmode="decimal" value="12.5" required>
+            </div>
+            <div class="field">
+              <label for="destination">Receiving account</label>
+              <input id="destination" name="destination" class="mono" spellcheck="false" required>
+            </div>
+          </div>
+          <button class="primary" type="submit">Create invoice</button>
+          <p class="hint" id="form-note"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Invoices</h2>
+          <span class="count" id="invoice-count"></span>
+        </div>
+        <div id="invoices" class="list"></div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card">
+        <div class="card-head">
+          <h2>Receipts</h2>
+          <span class="count" id="receipt-count"></span>
+        </div>
+        <p class="hint">One receipt per invoice, holding every transaction that paid it.</p>
+        <div id="receipts" class="list"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Needs review</h2>
+          <span class="count" id="review-count"></span>
+        </div>
+        <p class="hint">Payments that did not match exactly. They are never credited automatically.</p>
+        <div id="reviews" class="list"></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="card checks">
+    <div class="card-head">
+      <h2>Verification</h2>
+      <button id="run-checks" class="ghost" type="button">Run checks</button>
+    </div>
+    <p class="hint">
+      The engine's own scenario suite, running in this tab: memo rules, stroop arithmetic, the four
+      invoice states, the review barriers, replay after a crash, Horizon retries and the SEP-0007
+      network guard. The same suite is what <code>npm test</code> runs.
+    </p>
+    <div id="check-summary" class="check-summary"></div>
+    <ol id="checks" class="check-list"></ol>
+  </section>
+
+  <footer class="foot">
+    <span>remtion · Stellar Testnet only · no mainnet keys are used anywhere in this demo</span>
+    <button id="reset" class="link-button" type="button">Reset demo data</button>
+  </footer>
+</main>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>

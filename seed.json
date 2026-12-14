@@ -1,0 +1,280 @@
+{
+  "account": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+  "invoices": [
+    {
+      "id": "SL-A6MK5R22LZYL",
+      "merchant": "Nova Studio",
+      "description": "Brand identity \u2014 December",
+      "destination": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+      "asset": {
+        "type": "native"
+      },
+      "amount": "12.5",
+      "amount_stroops": "125000000",
+      "credited": "12.5",
+      "credited_stroops": "125000000",
+      "status": "paid",
+      "created_at": "2026-12-14T22:14:28.925Z",
+      "updated_at": "2026-12-14T22:15:09.702Z",
+      "ledger": [
+        {
+          "payment_id": "26854557896167425",
+          "transaction_hash": "8e229b7e7db7e0e3b24abce2861b88a8aac6528b5d1a66fc360b3326bd7aefa4",
+          "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+          "amount": "12.5000000",
+          "memo": "SL-A6MK5R22LZYL",
+          "at": "2026-12-14T22:14:33Z",
+          "stroops": "125000000"
+        }
+      ],
+      "review": [],
+      "receipt": {
+        "invoice_id": "SL-A6MK5R22LZYL",
+        "merchant": "Nova Studio",
+        "description": "Brand identity \u2014 December",
+        "asset": {
+          "type": "native"
+        },
+        "amount_expected": "12.5",
+        "amount_credited": "12.5",
+        "status": "paid",
+        "memo": "SL-A6MK5R22LZYL",
+        "issued_at": "2026-12-14T22:15:09.702Z",
+        "settled_at": "2026-12-14T22:14:33Z",
+        "transactions": [
+          {
+            "transaction_hash": "8e229b7e7db7e0e3b24abce2861b88a8aac6528b5d1a66fc360b3326bd7aefa4",
+            "amount": "12.5000000",
+            "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+            "at": "2026-12-14T22:14:33Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SL-B9UAPFW2YW7J",
+      "merchant": "Harbor DAO",
+      "description": "Contributor payroll, sprint 14",
+      "destination": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+      "asset": {
+        "type": "native"
+      },
+      "amount": "20",
+      "amount_stroops": "200000000",
+      "credited": "20",
+      "credited_stroops": "200000000",
+      "status": "paid",
+      "created_at": "2026-12-14T22:14:28.991Z",
+      "updated_at": "2026-12-14T22:15:09.705Z",
+      "ledger": [
+        {
+          "payment_id": "26854562191126529",
+          "transaction_hash": "9d07b8d0df5c62a209b41b4f018677a288eced0e3cbe1ba002b9b023099e73b2",
+          "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+          "amount": "8.0000000",
+          "memo": "SL-B9UAPFW2YW7J",
+          "at": "2026-12-14T22:14:38Z",
+          "stroops": "80000000"
+        },
+        {
+          "payment_id": "26854566486093825",
+          "transaction_hash": "edb65b89aef43cde7919798b293293f1d487d515de9605f4c136b01601fd7fde",
+          "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+          "amount": "12.0000000",
+          "memo": "SL-B9UAPFW2YW7J",
+          "at": "2026-12-14T22:14:43Z",
+          "stroops": "120000000"
+        }
+      ],
+      "review": [],
+      "receipt": {
+        "invoice_id": "SL-B9UAPFW2YW7J",
+        "merchant": "Harbor DAO",
+        "description": "Contributor payroll, sprint 14",
+        "asset": {
+          "type": "native"
+        },
+        "amount_expected": "20",
+        "amount_credited": "20",
+        "status": "paid",
+        "memo": "SL-B9UAPFW2YW7J",
+        "issued_at": "2026-12-14T22:15:09.705Z",
+        "settled_at": "2026-12-14T22:14:43Z",
+        "transactions": [
+          {
+            "transaction_hash": "9d07b8d0df5c62a209b41b4f018677a288eced0e3cbe1ba002b9b023099e73b2",
+            "amount": "8.0000000",
+            "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+            "at": "2026-12-14T22:14:38Z"
+          },
+          {
+            "transaction_hash": "edb65b89aef43cde7919798b293293f1d487d515de9605f4c136b01601fd7fde",
+            "amount": "12.0000000",
+            "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+            "at": "2026-12-14T22:14:43Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SL-K47X8RP66AET",
+      "merchant": "Nova Studio",
+      "description": "Rush delivery fee",
+      "destination": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+      "asset": {
+        "type": "native"
+      },
+      "amount": "5",
+      "amount_stroops": "50000000",
+      "credited": "6",
+      "credited_stroops": "60000000",
+      "status": "overpaid",
+      "created_at": "2026-12-14T22:14:29.034Z",
+      "updated_at": "2026-12-14T22:15:09.705Z",
+      "ledger": [
+        {
+          "payment_id": "26854570781069313",
+          "transaction_hash": "5bf6c9de7345dbfdedfc22a3e3c572c6981f2c2b3f122fe99dadffe2fa33524e",
+          "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+          "amount": "6.0000000",
+          "memo": "SL-K47X8RP66AET",
+          "at": "2026-12-14T22:14:48Z",
+          "stroops": "60000000"
+        }
+      ],
+      "review": [
+        {
+          "payment_id": "26854570781069313",
+          "transaction_hash": "5bf6c9de7345dbfdedfc22a3e3c572c6981f2c2b3f122fe99dadffe2fa33524e",
+          "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+          "amount": "6.0000000",
+          "memo": "SL-K47X8RP66AET",
+          "at": "2026-12-14T22:14:48Z",
+          "reason": "overpayment",
+          "detail": "received 6 XLM for a 5 invoice"
+        }
+      ],
+      "receipt": {
+        "invoice_id": "SL-K47X8RP66AET",
+        "merchant": "Nova Studio",
+        "description": "Rush delivery fee",
+        "asset": {
+          "type": "native"
+        },
+        "amount_expected": "5",
+        "amount_credited": "6",
+        "status": "overpaid",
+        "memo": "SL-K47X8RP66AET",
+        "issued_at": "2026-12-14T22:15:09.705Z",
+        "settled_at": "2026-12-14T22:14:48Z",
+        "transactions": [
+          {
+            "transaction_hash": "5bf6c9de7345dbfdedfc22a3e3c572c6981f2c2b3f122fe99dadffe2fa33524e",
+            "amount": "6.0000000",
+            "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+            "at": "2026-12-14T22:14:48Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SL-KKBFF35BVG8B",
+      "merchant": "Harbor DAO",
+      "description": "Archive migration",
+      "destination": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+      "asset": {
+        "type": "native"
+      },
+      "amount": "7",
+      "amount_stroops": "70000000",
+      "credited": "0",
+      "credited_stroops": "0",
+      "status": "unpaid",
+      "created_at": "2026-12-14T22:14:29.072Z",
+      "updated_at": "2026-12-14T22:14:29.072Z",
+      "ledger": [],
+      "review": [],
+      "receipt": null
+    },
+    {
+      "id": "SL-LUTHTTAV6T7V",
+      "merchant": "Nova Studio",
+      "description": "Certificate renewal",
+      "destination": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+      "asset": {
+        "type": "native"
+      },
+      "amount": "3",
+      "amount_stroops": "30000000",
+      "credited": "3",
+      "credited_stroops": "30000000",
+      "status": "paid",
+      "created_at": "2026-12-14T22:14:29.108Z",
+      "updated_at": "2026-12-14T22:15:09.711Z",
+      "ledger": [
+        {
+          "payment_id": "26854579371003905",
+          "transaction_hash": "48a2fdd9e68a4499d04ea9249e6d798f045424cf679439d9a28ca4175cd2a49b",
+          "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+          "amount": "3.0000000",
+          "memo": "SL-LUTHTTAV6T7V",
+          "at": "2026-12-14T22:14:58Z",
+          "stroops": "30000000"
+        }
+      ],
+      "review": [
+        {
+          "payment_id": "26854583665954817",
+          "transaction_hash": "e8bf7ab8b81d91be4efb633369904f552b6e7eab2ae9963fe51234a23a38b8da",
+          "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+          "amount": "3.0000000",
+          "memo": "SL-LUTHTTAV6T7V",
+          "at": "2026-12-14T22:15:03Z",
+          "reason": "duplicate_payment",
+          "detail": null
+        }
+      ],
+      "receipt": {
+        "invoice_id": "SL-LUTHTTAV6T7V",
+        "merchant": "Nova Studio",
+        "description": "Certificate renewal",
+        "asset": {
+          "type": "native"
+        },
+        "amount_expected": "3",
+        "amount_credited": "3",
+        "status": "paid",
+        "memo": "SL-LUTHTTAV6T7V",
+        "issued_at": "2026-12-14T22:15:09.711Z",
+        "settled_at": "2026-12-14T22:14:58Z",
+        "transactions": [
+          {
+            "transaction_hash": "48a2fdd9e68a4499d04ea9249e6d798f045424cf679439d9a28ca4175cd2a49b",
+            "amount": "3.0000000",
+            "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+            "at": "2026-12-14T22:14:58Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SL-V82YGK7FZY25",
+      "merchant": "Nova Studio",
+      "description": "Courier shipping",
+      "destination": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+      "asset": {
+        "type": "native"
+      },
+      "amount": "4",
+      "amount_stroops": "40000000",
+      "credited": "0",
+      "credited_stroops": "0",
+      "status": "unpaid",
+      "created_at": "2026-12-14T22:14:29.144Z",
+      "updated_at": "2026-12-14T22:14:29.144Z",
+      "ledger": [],
+      "review": [],
+      "receipt": null
+    }
+  ]
+}

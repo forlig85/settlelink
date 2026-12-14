@@ -1,0 +1,242 @@
+{
+  "generated_at": "2026-12-14T22:15:09Z",
+  "network": "testnet",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "merchant": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+  "payer": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+  "invoices": {
+    "exact": {
+      "id": "SL-A6MK5R22LZYL",
+      "amount": "12.5",
+      "description": "Brand identity \u2014 December",
+      "merchant": "Nova Studio"
+    },
+    "partial": {
+      "id": "SL-B9UAPFW2YW7J",
+      "amount": "20",
+      "description": "Contributor payroll, sprint 14",
+      "merchant": "Harbor DAO"
+    },
+    "overpaid": {
+      "id": "SL-K47X8RP66AET",
+      "amount": "5",
+      "description": "Rush delivery fee",
+      "merchant": "Nova Studio"
+    },
+    "wrong_memo": {
+      "id": "SL-KKBFF35BVG8B",
+      "amount": "7",
+      "description": "Archive migration",
+      "merchant": "Harbor DAO"
+    },
+    "duplicate": {
+      "id": "SL-LUTHTTAV6T7V",
+      "amount": "3",
+      "description": "Certificate renewal",
+      "merchant": "Nova Studio"
+    },
+    "no_memo": {
+      "id": "SL-V82YGK7FZY25",
+      "amount": "4",
+      "description": "Courier shipping",
+      "merchant": "Nova Studio"
+    }
+  },
+  "payments": [
+    {
+      "hash": "8e229b7e7db7e0e3b24abce2861b88a8aac6528b5d1a66fc360b3326bd7aefa4",
+      "ledger": 6252564,
+      "amount": "12.5",
+      "memo": "SL-A6MK5R22LZYL"
+    },
+    {
+      "hash": "9d07b8d0df5c62a209b41b4f018677a288eced0e3cbe1ba002b9b023099e73b2",
+      "ledger": 6252565,
+      "amount": "8",
+      "memo": "SL-B9UAPFW2YW7J"
+    },
+    {
+      "hash": "edb65b89aef43cde7919798b293293f1d487d515de9605f4c136b01601fd7fde",
+      "ledger": 6252566,
+      "amount": "12",
+      "memo": "SL-B9UAPFW2YW7J"
+    },
+    {
+      "hash": "5bf6c9de7345dbfdedfc22a3e3c572c6981f2c2b3f122fe99dadffe2fa33524e",
+      "ledger": 6252567,
+      "amount": "6",
+      "memo": "SL-K47X8RP66AET"
+    },
+    {
+      "hash": "901a6348a8d67b9a3e36d7376d5768abad94d66a1e2dcb43d54494ebdc904b4d",
+      "ledger": 6252568,
+      "amount": "7",
+      "memo": "SL-P8MF8R48EX7T"
+    },
+    {
+      "hash": "48a2fdd9e68a4499d04ea9249e6d798f045424cf679439d9a28ca4175cd2a49b",
+      "ledger": 6252569,
+      "amount": "3",
+      "memo": "SL-LUTHTTAV6T7V"
+    },
+    {
+      "hash": "e8bf7ab8b81d91be4efb633369904f552b6e7eab2ae9963fe51234a23a38b8da",
+      "ledger": 6252570,
+      "amount": "3",
+      "memo": "SL-LUTHTTAV6T7V"
+    },
+    {
+      "hash": "6331cd1f1f16594c5aa5c5da090ae4c1ae92401805528b3ea8d02d4c9112658c",
+      "ledger": 6252571,
+      "amount": "4",
+      "memo": null
+    }
+  ],
+  "sync": [
+    {
+      "ok": true,
+      "account": "GBR3EWLO2T2SFNX43Q7WYCKOD4BWMC7FDGYSASQWZANXQCP74PEKWVSI",
+      "fromCursor": null,
+      "toCursor": "26854587960934401",
+      "pages": 1,
+      "paymentsSeen": 9,
+      "invoicesUpdated": 6,
+      "startedAt": "2026-12-14T22:15:09.353Z",
+      "finishedAt": "2026-12-14T22:15:09.716Z",
+      "horizon": "https://horizon-testnet.stellar.org"
+    }
+  ],
+  "summary": {
+    "invoices": 6,
+    "expected": "51.5",
+    "credited": "41.5",
+    "outstanding": "10",
+    "byStatus": {
+      "paid": 3,
+      "overpaid": 1,
+      "unpaid": 2
+    },
+    "receipts": 4
+  },
+  "reconciliation": [
+    {
+      "id": "SL-A6MK5R22LZYL",
+      "merchant": "Nova Studio",
+      "amount": "12.5",
+      "credited": "12.5",
+      "status": "paid",
+      "receipt": "2026-12-14T22:15:09.702Z",
+      "transactions": [
+        "8e229b7e7db7e0e3b24abce2861b88a8aac6528b5d1a66fc360b3326bd7aefa4"
+      ],
+      "review": []
+    },
+    {
+      "id": "SL-B9UAPFW2YW7J",
+      "merchant": "Harbor DAO",
+      "amount": "20",
+      "credited": "20",
+      "status": "paid",
+      "receipt": "2026-12-14T22:15:09.705Z",
+      "transactions": [
+        "9d07b8d0df5c62a209b41b4f018677a288eced0e3cbe1ba002b9b023099e73b2",
+        "edb65b89aef43cde7919798b293293f1d487d515de9605f4c136b01601fd7fde"
+      ],
+      "review": []
+    },
+    {
+      "id": "SL-K47X8RP66AET",
+      "merchant": "Nova Studio",
+      "amount": "5",
+      "credited": "6",
+      "status": "overpaid",
+      "receipt": "2026-12-14T22:15:09.705Z",
+      "transactions": [
+        "5bf6c9de7345dbfdedfc22a3e3c572c6981f2c2b3f122fe99dadffe2fa33524e"
+      ],
+      "review": [
+        "overpayment"
+      ]
+    },
+    {
+      "id": "SL-KKBFF35BVG8B",
+      "merchant": "Harbor DAO",
+      "amount": "7",
+      "credited": "0",
+      "status": "unpaid",
+      "receipt": null,
+      "transactions": [],
+      "review": []
+    },
+    {
+      "id": "SL-LUTHTTAV6T7V",
+      "merchant": "Nova Studio",
+      "amount": "3",
+      "credited": "3",
+      "status": "paid",
+      "receipt": "2026-12-14T22:15:09.711Z",
+      "transactions": [
+        "48a2fdd9e68a4499d04ea9249e6d798f045424cf679439d9a28ca4175cd2a49b"
+      ],
+      "review": [
+        "duplicate_payment"
+      ]
+    },
+    {
+      "id": "SL-V82YGK7FZY25",
+      "merchant": "Nova Studio",
+      "amount": "4",
+      "credited": "0",
+      "status": "unpaid",
+      "receipt": null,
+      "transactions": [],
+      "review": []
+    }
+  ],
+  "review_queue": [
+    {
+      "reason": "missing_memo",
+      "payment_id": "26854587960934401",
+      "transaction_hash": "6331cd1f1f16594c5aa5c5da090ae4c1ae92401805528b3ea8d02d4c9112658c",
+      "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+      "amount": "4.0000000",
+      "memo": null,
+      "at": "2026-12-14T22:15:08Z",
+      "note": "no invoice with this memo on this account"
+    },
+    {
+      "payment_id": "26854583665954817",
+      "transaction_hash": "e8bf7ab8b81d91be4efb633369904f552b6e7eab2ae9963fe51234a23a38b8da",
+      "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+      "amount": "3.0000000",
+      "memo": "SL-LUTHTTAV6T7V",
+      "at": "2026-12-14T22:15:03Z",
+      "reason": "duplicate_payment",
+      "detail": null,
+      "invoice_id": "SL-LUTHTTAV6T7V",
+      "merchant": "Nova Studio"
+    },
+    {
+      "reason": "memo_mismatch",
+      "payment_id": "26854575076044801",
+      "transaction_hash": "901a6348a8d67b9a3e36d7376d5768abad94d66a1e2dcb43d54494ebdc904b4d",
+      "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+      "amount": "7.0000000",
+      "memo": "SL-P8MF8R48EX7T",
+      "at": "2026-12-14T22:14:53Z",
+      "note": "no invoice with this memo on this account"
+    },
+    {
+      "payment_id": "26854570781069313",
+      "transaction_hash": "5bf6c9de7345dbfdedfc22a3e3c572c6981f2c2b3f122fe99dadffe2fa33524e",
+      "from": "GBC7S722WCQFJ5NCVZUTAUTSBZPTMS3KRLRGM7HR6D7UWV4H5JCO7A54",
+      "amount": "6.0000000",
+      "memo": "SL-K47X8RP66AET",
+      "at": "2026-12-14T22:14:48Z",
+      "reason": "overpayment",
+      "detail": "received 6 XLM for a 5 invoice",
+      "invoice_id": "SL-K47X8RP66AET",
+      "merchant": "Nova Studio"
+    }
+  ]
+}

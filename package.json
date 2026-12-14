@@ -1,0 +1,18 @@
+{
+  "name": "settlelink",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stellar invoices that reconcile themselves: invoice creation, on-chain payment matching and one-receipt-per-invoice issuance on Stellar Testnet.",
+  "license": "MIT",
+  "author": "remtion",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "start": "node server/index.js",
+    "sync": "node scripts/sync.mjs",
+    "invoice": "node scripts/invoice.mjs"
+  }
+}
