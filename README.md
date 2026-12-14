@@ -14,6 +14,13 @@ Built for **Stellar Hacks: Full Orbit** (DoraHacks), December 2026.
 
 ---
 
+## Who it is for
+
+Freelancers, small studios and small DAOs that invoice in crypto and reconcile by
+hand: the people who currently match a wallet's incoming payments against a
+spreadsheet at the end of the month, and who have to prove to a client or an
+accountant that a specific invoice was paid.
+
 ## The problem
 
 A freelancer or a small DAO sends an invoice, the client pays in XLM or USDC,
@@ -127,7 +134,7 @@ The same `src/` modules run in the browser demo, in the zero-dependency Node
 server, in the CLI, and in the test suite. There is no second implementation of
 the matching rules anywhere.
 
-## Run it
+## How to run
 
 ```bash
 npm test          # 20 scenarios + a coverage check, no dependencies
