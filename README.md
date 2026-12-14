@@ -40,7 +40,7 @@ SL-7QK2M9XTR4BZ                             12.5000000 XLM       tx hash
 3. Press **Sync payments**. The page reads the receiving account from Horizon
    and reconciles it. Every receipt links to the transaction that paid it on
    stellar.expert.
-4. Press **Run checks** to run the engine's 21-scenario suite in the tab.
+4. Press **Run checks** to run the engine's 20 scenario checks in the tab.
 
 ## How a payment is matched
 
@@ -130,7 +130,7 @@ the matching rules anywhere.
 ## Run it
 
 ```bash
-npm test          # 21 scenarios, no dependencies
+npm test          # 20 scenarios + a coverage check, no dependencies
 npm start         # http://localhost:8787 — same page, JSON file store
 ```
 
@@ -161,8 +161,9 @@ credited against 51.5 XLM invoiced, 4 receipts, 4 review items.
 
 ## Tests
 
-`npm test` runs 21 scenarios through `node:test`; the demo page runs the same
-list in the browser so a reviewer can see them pass without installing
+`npm test` runs 21 tests through `node:test` — the 20 scenario checks below plus
+a coverage assertion that fails if fewer than 12 exist. The demo page runs the
+same 20 checks in the browser so a reviewer can see them pass without installing
 anything. Coverage: memo id format and byte length, stroop arithmetic and
 amount validation, the four invoice states, every review reason, a second
 successful payment on a settled invoice, page replay, a simulated crash between

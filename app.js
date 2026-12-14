@@ -9,6 +9,7 @@ import { SettleLink } from './src/service.js';
 import { HorizonClient } from './src/horizon.js';
 import { LocalStorageStore } from './src/store.js';
 import { REVIEW_LABEL, STATUS } from './src/reconcile.js';
+import { toStroops, fromStroops } from './src/stroops.js';
 import { horizonFor } from './src/sep0007.js';
 import { runScenarios } from './src/scenarios.js';
 
@@ -25,6 +26,16 @@ const settle = new SettleLink({
 
 const el = (id) => document.getElementById(id);
 const address = (value) => `${value.slice(0, 6)}…${value.slice(-4)}`;
+
+// Horizon reports amounts with all seven decimals ("7.0000000"); show them the
+// way the invoice does.
+function formatAmount(value) {
+  try {
+    return fromStroops(toStroops(value));
+  } catch {
+    return value;
+  }
+}
 
 function timeLabel(iso) {
   if (!iso) return '—';
@@ -183,7 +194,7 @@ function renderReviews(reviews) {
     const item = node('div', 'review');
     item.append(node('strong', '', REVIEW_LABEL[review.reason] ?? review.reason));
     const facts = [];
-    if (review.amount) facts.push(`${review.amount} XLM`);
+    if (review.amount) facts.push(`${formatAmount(review.amount)} XLM`);
     if (review.memo) facts.push(`memo ${review.memo}`);
     if (review.from) facts.push(`from ${address(review.from)}`);
     item.append(node('div', 'muted', facts.join(' · ') || 'no payment details'));
