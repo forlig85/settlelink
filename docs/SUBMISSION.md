@@ -79,10 +79,14 @@ merchant accounts and authentication, email/webhook delivery, an operator UI for
 approving review items, and XLM-only invoice form in the UI (the engine already
 handles issued assets and checks the issuer).
 
-## What the submitter has to do
+## Submitted
 
-1. Sign in to DoraHacks (account or wallet sign-in — user action).
-2. Open https://dorahacks.io/hackathon/stellar-hacks-full-orbit and submit a
-   BUIDL with the fields above.
-3. If the repo is not listed by the form, paste the GitHub URL directly;
-   GitHub link is a required field.
+Submitted to DoraHacks on 2026-12-15 12:26 UTC (21:26 KST) as build `54649`:
+**https://dorahacks.io/build/54649** — status "under review", track `Default Track`,
+editable until the deadline (2026-12-30 05:00 KST).
+
+Fields actually used: project name, the short description above, tag `Crypto / Web3`,
+this repository, the demo URL, the long description above, and a logo
+(`docs/screenshots/logo-1024.png`, the mark from the demo page). Contact details
+and the organizer questions were entered in the form and are visible only to the
+organizers.
